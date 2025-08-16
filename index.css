@@ -1,0 +1,634 @@
+.container1 {
+  max-width: 1200px;
+  padding-left: 10px;
+  padding-right: 10px;
+  margin-left: auto;
+  margin-right: auto;
+  display: flex;
+  gap: 10px;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 10px;
+}
+
+@media (min-width: 768px) {
+  .container {
+    padding-left: 0;
+    padding-right: 0;
+    justify-content: space-between;
+  }
+}
+.fav {
+  display: flex;
+  gap: 10px;
+  border: 1px solid #D3D3D3;
+  border-radius: 5px;
+  justify-content: space-between;
+  max-width: 150px;
+  width: 100%;
+  padding: 5px 17px 1px 5px;
+  
+}
+.card-main {
+  border: #D3D3D3 1px solid;
+  padding: 5px 5px;
+  
+}
+
+
+.all-design{
+  text-transform: uppercase;
+  padding:0 14px;
+
+	line-height:38px;
+	text-transform:uppercase;
+	font-size:14px;
+  border:1px solid #25bce9;
+	border-radius: 3px;
+  color: #25bce9;
+  font-weight: 700;
+	-o-border-radius: 3px;
+	-moz-border-radius: 3px;
+	-webkit-border-radius: 3px;
+  max-width: 150px;
+  text-align: center;
+  margin-left: 3px;
+}
+.new {
+  font-size: 14px;
+  font-weight: 700;
+  padding-bottom: 5px;
+}
+
+.fav-text {
+  font-size: 14px;
+  margin-left: 4px;
+  padding-top: 1px;
+  color: #6c757d;
+  display: inline-block; /* Ensures proper centering */
+}
+
+.fav .fa-heart {
+  color: #6c757d; /* Set the color for the heart icon */
+  font-size: 15px; /* Adjust the size if needed */
+  margin-left: 15px;
+ padding-bottom: 4px;
+  
+ 
+}
+
+
+.fav .fa-eye{
+  color: #6c757d; /* Set the color for the heart icon */
+  font-size: 15px; /* Adjust the size if needed */
+  margin-left: 6px;
+  padding-left: 10px;
+ padding-bottom: 4px;
+  
+}
+.tes-name a{
+  color: #000 !important;
+  font-size: 25px;
+  font-weight: 800;
+  
+}
+.tes-name{
+  
+ margin-top: 2px;
+}
+.tes-name p{
+  
+  color: #6c757d;
+  font-size:18px ;
+}
+.tes-decs{
+  margin-top: 0.5px;
+}
+.tes-decs p {
+ 
+  color: #999 !important;
+ 
+   
+  
+  /* Ensure the color is applied with higher specificity */
+}
+
+
+
+
+
+
+/* If the <span> needs styling or spacing adjustments */
+.icon-title i.fa-star {
+  font-size: 12px !important; /* Force the size to 16px */
+  /* Force the color to gold */
+  margin: 5px;
+}
+
+
+.psd-design{
+  font-size: 15px;
+  color: #6c757d;
+  letter-spacing: 1px;
+  padding-left: 30px;
+ 
+}
+.STARCLASS {
+  display: flex;
+  gap: 5px;
+  padding-bottom: 6px;
+  
+}
+.STARCLASS img{
+  cursor: pointer;
+  
+}
+.STARCLASS img {
+  cursor: pointer;
+}
+
+.STARCLASS img.active {
+  /* Adjust this as needed to reflect the active state */
+  border-color: gold;
+}
+
+.STARCLASS {
+  background-color: transparent; /* Default background */
+  transition: background-color 0.3s ease;
+}
+
+.fav-main {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+  max-width: 300px;
+  justify-content: space-between;
+  padding: 5px 5px;
+}
+
+
+
+
+
+.carousel {
+  position: relative;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+   margin-left: 325px;
+ 
+}
+
+.carousel-inner {
+ 
+
+  
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  -webkit-overflow-scrolling: touch;
+  width: 100%;
+  height: 100%;
+ margin-bottom: 20px;
+ transition: transform 0.5s ease-in-out; 
+  scroll-padding: 0 2px; /* Add this line */
+}
+
+.carousel-item {
+  margin-left: 1px;
+  border: #ccc solid 0.5px;
+  width: 100%;
+  height: 100%;
+  padding: 5px 4px;
+   /* Adjust this to fit your slide width */
+ 
+}
+.carousel-item img {
+  max-width: 100%;
+  height: 430px;
+  
+}
+
+.info {
+  text-align: center;
+  margin-top: 1rem;
+}
+
+.info h3 {
+  margin-bottom: 0.5rem;
+  font-size: 1.5rem;
+  color: #333;
+}
+
+.info p {
+  margin: 0.5rem 0;
+  font-size: 1.2rem;
+  color: #666;
+}
+
+.info .rating {
+  color: #ffa500;
+  margin-top: 0.5rem;
+  font-size: 1.2rem;
+}
+
+.carousel-controls {
+  margin-top: 1.5rem;
+  display: flex;
+  justify-content: center;
+}
+
+.prev-btn,
+.next-btn {
+  background-color: #fff;
+  border: 1px solid #ccc;
+  padding: 0.7rem 1.2rem;
+  margin: 0 0.5rem;
+  cursor: pointer;
+  border-radius: 5px;
+  transition: background-color 0.3s, border-color 0.3s;
+  font-size: 1.2rem;
+  color: #333;
+}
+
+.prev-btn:hover,
+.next-btn:hover {
+  background-color: #f1f1f1;
+  border-color: #999;
+}
+
+
+.fa-star {
+  font-size:13px;
+  color: gray;
+}
+.fa-star.checked {
+  color: yellow;
+  
+}
+.eve-main {
+  display: flex;
+  justify-content: space-between;
+  max-width: 300px;
+  align-items: center;
+  padding-left: 10px;
+  padding-bottom: 10px;
+  padding-top: 5px;
+ 
+}
+.eve-main .new,.fiteenColor{
+ 
+  font-size: 15px;
+  
+  
+}
+.fiteenColor {
+ 
+ margin-top: -5.5px;/* Ensure no padding at the top */
+}
+
+.logo-container {
+  height: 100px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.text-item{
+  letter-spacing: 1.3px;
+}
+.text-item.active {
+  color: #25bce9;
+  padding-bottom: 2px;
+  border-bottom: 2px solid #25bce9;
+  cursor: pointer;
+ 
+}  
+
+.slider1class{
+ 
+  width: 100%;
+  height: 600px;
+  
+  overflow: hidden;
+}
+
+.let-talk-button{
+  max-width: 200px;
+  color: #25bce9;
+border: 1px solid #25bce9;
+border-radius: 5px;
+  padding: 10px 20px;
+  margin: auto;
+  text-transform: uppercase;
+  margin-top: 20px;
+  margin-bottom: 50px;
+}
+.fiteenColor{
+  color: #25bce9;
+
+}
+.slider{
+  display: block;
+  margin: auto;
+  
+  overflow: hidden;
+  padding-right: 20px;
+ 
+
+
+  padding: 10px 0px;
+
+
+}
+.slide-show {
+  height: 50vh !important;
+}
+
+/* Medium devices (tablets, 1024px and below) */
+@media (max-width: 1024px) {
+  .slide-show {
+    height: 50vh !important;
+  }
+}
+
+/* Small devices (landscape phones, 768px and below) */
+@media (max-width: 768px) {
+  .slide-show {
+    height: 50vh !important;
+  }
+}
+.logo {
+  height: 65px;
+}
+
+.search-container {
+  position: relative;
+  display: flex;
+  margin-left: 10px;
+  justify-content: center;
+  align-items: center;
+}
+
+.search-input {
+  
+  height: 40px;
+  width: 300px;
+  text-align: start;
+  border: 1px solid #D3D3D3;
+  padding-left: 10px;
+}
+.search-input::placeholder {
+  
+  text-align: center;
+  letter-spacing: 1px; /* Center the placeholder text */
+  font-size: 20px; /* Adjust font size for the placeholder text */
+  color: #6c757d;
+}
+
+.search-button {
+  height: 30px;
+  width: 40px;
+  background-color: #61bd3d;
+  text-align: center;
+}
+.search-icon {
+  position: absolute; /* Absolute positioning to place it on the right */
+  right: 15px; /* Distance from the right edge of the input field */
+  top: 50%; /* Center vertically */
+  transform: translateY(-50%); /* Adjust vertical alignment */
+  height: 20px; /* Adjust icon size if needed */
+  width: 20px; /* Adjust icon size if needed */
+ 
+    filter: grayscale(100%) brightness(50%);
+
+
+  border-radius: 50%; /* Optional: round the background */
+}
+
+.cart-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+.contact-info {
+  text-align: center;
+  
+}
+
+.contact-text {
+  font-size: 16px;
+  color: black;
+  font-weight: bold;
+}
+
+
+
+.outer-container {
+  padding-left: 20px;
+  padding-right: 20px;
+  overflow-x: auto;
+}
+
+.inner-container {
+  display: flex;
+  gap: 30px;
+
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px;
+  margin: auto;
+}
+.contact-number {
+  font-size: 22px;
+  color: black;
+
+  line-height: 22px;
+}
+.pro-text,
+.text-item {
+  flex: 1;
+  max-width: 120px;
+  text-align: center;
+  font-weight: bold;
+  font-size: 19px;
+  line-height: 22px;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.card{
+  margin-left: 20px;
+}
+
+.text-item-110 {
+  max-width: 110px;
+}
+.slick-slide{
+  margin-left: 20px;
+  overflow: hidden;
+}
+.custom-next{
+  position: absolute;
+  top: 40%;
+  right: -9px;
+  cursor: pointer;}
+  
+.custom-prev{
+  position: absolute;
+  top: 40%;
+  left: -9px;
+  cursor: pointer;
+
+}
+.slick-prev{
+  left: 0px !important;
+}  
+
+
+.toggle-div{
+  display: none;
+}
+.visible{
+  display: block;
+}
+#toggleText {
+  display: none;
+  cursor: pointer;
+  margin-top: 10px;
+  position: absolute;
+  top: 40px;
+  right: 10%;
+  background-color: #fff; /* Background color for the dropdown */
+  border: 1px solid #ddd; /* Light border for the dropdown */
+  border-radius: 5px; /* Rounded corners */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Shadow effect */
+  padding: 10px; /* Padding inside the dropdown */
+  z-index: 1000; /* Ensure it is above other content */
+  width: 200px; /* Set a width for consistency */
+}
+
+#toggleText.visible {
+  display: block;
+}
+
+.option {
+  text-align: center;
+  display: block;
+  padding: 8px 12px; /* Padding around each option */
+  color: #333; /* Text color */
+  text-decoration: none; /* Remove underline from links */
+  border-radius: 3px; /* Slightly rounded corners for options */
+}
+
+.option:hover {
+  background-color: #f0f0f0; /* Background color on hover */
+  color: #000; /* Text color on hover */
+}
+
+#toggleText.visible {
+  display: block;
+  position: absolute;
+  top: 39px;
+  left: 45%;
+}
+.h21-class{
+  display: none;
+}
+
+@media (max-width: 1224px) {
+  .block-title-w ul {
+    display: flex;
+    flex-wrap: nowrap; /* Disable wrapping */
+    overflow-x: scroll; /* Enable horizontal scrolling */
+    -webkit-overflow-scrolling: touch; /* Smooth scrolling on touch devices */
+  }
+
+  .block-title-w ul li {
+    display: inline-block;
+  }
+
+  .block-title-w ul li a {
+    display: inline-block;
+    padding: 10px;
+  }
+}
+@media (max-width:992px) {
+  .h21-class{
+    display: block;
+  } 
+  .h2-class{
+    display: none;
+  }
+  .h3-class{
+    display: none;
+  }
+  
+}
+
+@media (min-width: 1024px) {
+  .outer-container {
+    overflow-x: hidden;
+  }
+  .scrollable-tabs {
+    overflow-x: auto; /* Enable horizontal scrolling */
+    flex-wrap: nowrap; /* Prevent wrapping of list items */
+}
+
+}
+@media (max-width: 1024px) {
+  .pro-text,
+  .text-item {
+    font-size: 13px !important;
+    line-height: 15px !important;
+  }
+  .logo{
+    height: 50px;
+  }
+  .search-input{
+    width: unset;
+  }
+  .block-title-w ul li a{
+    line-height: 18px;
+  }
+}
+
+
+@media (max-width: 768px) {
+
+  .cart-container {
+    display: none;
+  }
+ 
+  .h21-class{
+    display: block;
+  }
+}
+@media (max-width:600px) {
+  .logo-footer{
+    width: 200px;
+  }
+  
+}
+
+@media (max-width:480px) {
+  .slider{
+    padding-right: 20px;
+
+  }
+  .slick-slide{
+    margin-left: 16px;
+  }
+  .custom-next{
+  right: 15px;
+  }
+  .custom-prev{
+    left: 0px;
+  }
+.all-design{
+  margin-bottom: 20px;
+}
+  
+}

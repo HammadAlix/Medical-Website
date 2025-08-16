@@ -1,0 +1,37 @@
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# IDEs and editors
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# Build artifacts
+dist/
+build/
+
+# Dependency directories (if using npm/yarn for tooling)
+node_modules/
+
+# Logs
+*.log
+
+# Environment files (if any)
+.env
+.env.*
+
+# Cache and temp files
+*.cache/
+tmp/
+*.tmp
+
+# Coverage reports
+coverage/
+
+# Optional: Ignore uploads or user-generated content
+uploads/
+
+# Optional: Ignore test snapshots
+__snapshots__/
